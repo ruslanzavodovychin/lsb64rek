@@ -1,0 +1,5 @@
+﻿  lab6.4.2.cpp
+D:\ддпу лабараторні\lab6.4.2\Project1\Project1\lab6.4.2.cpp(75,25): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\ддпу лабараторні\lab6.4.2\Project1\Project1\lab6.4.2.cpp(96,25): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+D:\ддпу лабараторні\lab6.4.2\Project1\Project1\lab6.4.2.cpp(142,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Project1.vcxproj -> D:\ддпу лабараторні\lab6.4.2\Project1\x64\Debug\Project1.exe
